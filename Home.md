@@ -10,17 +10,19 @@ To figure out the size and shape of the keys themselves, I downloaded and modifi
 
 I made the key tops out of epoxy resin, by first sculpting a key out of modeling clay and then creating a mold of that key and casting it using a two-part epoxy resin. This is pretty time-consuming and requires a molding material (I used 'Blue Stuff') and an epoxy resin. 
 
+![picture of some of the clay sculpted keys](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/clay_key_blanks.jpg)
+
 Another way to make keys would be to order some steno key-toppers (link) and use those. 
 
 I know from experience that it is nearly impossible to cast a perfect fit for the key stem. The little bit of the key that goes into the key-switch itself must be just exactly the right size - too big and the key won't fit, too small and the key will be loose and will pop out on its own. So I just ordered a set of 3D-printed keys specifically designed for the Alps/Matias key switches. Then I used a dremel tool to shave off some of the keys around the edges so I could just glue these key stems to the bottom of my custom-made keys.
 
-## Key switches
+## Key switches and keyboard case
 
 I used a set of Matias linear key-switches. I have previously found these keys-witches to work really well but they require a lot of force to depress, especially if you are typing a really complicated cord. To address this, I opened up the keys and cut the springs inside them to about 3/4th of their original length. This seemed to help a little.
 
 To put the key-switches on the crayon box, I used a scissors to punch a set of holes for the pegs in the top of the box - it was helpful to first draw a set of guides based on my key outline. I wanted the thumb keys lowered compared to the other keys, so I cut a set of holes in the plastic, just wide enough for the sliding bit of the key-switch to fit through.
 
-## Wiring:
+## Wiring
 
 As is described in the Volksboard documentation (link), you have to connect one diode per switch all on the same side of the switch (I attached the diode to the duller, bronze-colored peg rather than the shinier, gold-colored peg). The side of the doide with the dark stripe should face away from the switch. So the lighter-colored side of the diode needs to be closer to the switch.
 
