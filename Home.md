@@ -50,17 +50,25 @@ On the other side, you can see that for most of the switches, just the metal lea
 
 ## Wiring
 
+There is a pretty good description of how to wire a NKRO keyboard here (link). The fundamentals seem to be the same no matter what the specific key layout happens to be.
+
 As is described in the Volksboard documentation (link), you have to connect one diode per switch all on the same side of the switch (I attached the diode to the duller, bronze-colored peg rather than the shinier, gold-colored peg). The side of the doide with the dark stripe should face away from the switch. So the lighter-colored side of the diode needs to be closer to the switch.
+
+![Wiring for just the rows of the Crayonboard](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/row_wiring.jpg)
 
 All the diodes in a given row are connected to each other on the dark side of the diode - i.e. put the solder joint connecting the first and second diode so that the dark side of the first has a direct connection with the dark side of the second. Repeat to connect the second to the third and so on until the end of the row. Don’t connect the rows together. I connected the diodes just by bending the wire leading away from one diode and soldering it to the next diode.
 
 I found it was easiest to do the diodes first, then to thread the ‘column’ wires underneath them. You could put the columns on top or do them first though if you want. For each column, connect the non-diode pegs. My setup has only three rows, and I only needed to hook up a switch in the third row (the vowels) for 5 of the columns.
 
+![Wiring for just the rows and columns the Crayonboard](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/wiring_detail_4.jpg)
+
 Solder each of the column wires to a pin location in the Teensy (or whatever board you are using). Also, connect each of the rows to a pin location of its own. I had 10 columns plus 3 rows, for a total of 13 pins needed.
 
-I’m using a teensy 2+. As far as I can tell, you can use almost any teensy board as long as you remember which pin is the LED pin, and as long as you can figure out which pin location is for pin 1, pin 2, pin 3 (etc.). There is a handy chart here (link). You have to use the numbering system which is labeled ‘Arduino,’ and keep track of which pin is attached to which row and column.
+![Zoomed-out wiring picture](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/wiring_detail_larger.jpg)
 
-Of course I didn’t use different colors of wires, nor did I solder the rows and columns onto my teensy board in sequential order or anything useful like that, because that would have taken all the fun out of figuring out which column matches which pin. 
+I’m using a teensy 2+. As far as I can tell, you can use almost any teensy board as long as you remember which pin location is for the LED (on mine it is 11), and as long as you can figure out which pin location is for pin 1, pin 2, pin 3 (etc.). There is a handy chart here (link). You have to use the numbering system which is labeled ‘Arduino,’ and keep track of which pin is attached to which row and column.
+
+Of course I didn’t use different colors of wires, nor did I solder the rows and columns onto my teensy board in sequential order or anything useful like that.
 
 ## Software:
 
@@ -68,7 +76,7 @@ I’m using the StenoFW software modified for Volksboard, and further modifying 
 
 After I got this new keyboard layout done, I had to make a companion .h file using a python script called genHeader.py. But first it is important to remember to modify the relevant line near the head of genHeader.py to read ‘board = __import__(“Crayonboard”)__’ rather than “Volksboard” or “Stenoboard” (or something similar). This process of creating a new .h file is described in the ReadMe file for StenoFW. The command I used was:
 
-python3 genheader.py >Crayonboard.h
+`python3 genheader.py >Crayonboard.h`
 
 I used the python3 command because my default python version is 2.7 and you need python 3 for this.
 
