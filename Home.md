@@ -12,9 +12,9 @@ Here's a description of how I made this:
 
 I used a set of Matias linear key-switches. I have previously found these keys-witches to work really well but they require a lot of force to depress, especially if you are typing a really complicated cord. To address this, I opened up the keys and cut the springs inside them to about 3/4th of their original length. This seemed to help a little.
 
-![Crayon box after the crayons are taken out](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/crayon_box_emptied.jpg)
-
 To put the key-switches on the crayon box, I used a scissors to punch a set of holes for the pegs in the top of the box - it was helpful to first draw a set of guides based on my key outlines. 
+
+![Crayon box after the crayons are taken out](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/crayon_box_emptied.jpg)
 
 ![Template mounted on the Crayonboard](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/switch_location_template.jpg)
 
