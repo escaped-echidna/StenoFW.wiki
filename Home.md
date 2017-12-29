@@ -1,12 +1,34 @@
 # Crayonboard:
 
-![The original crayon case from which the Crayonboard was made](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/color_box_original.jpg)
-
 ![The finished, operational Crayonboard](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/crayonboard_overall.jpg)
+
+![The original crayon case from which the Crayonboard was made](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/color_box_original.jpg)
 
 This is a stenography keyboard made out of a plastic crayon case, using open source software (Plover - [http://www.openstenoproject.org/](http://www.openstenoproject.org/)) on a mechanical N-key-rollover (NKRO) layout. The software included here was forked from the [Volksboard repository](https://github.com/chauser/StenoFW) and the idea is pretty similar to the Volksboard. 
 
 Here's a description of how I made this:
+
+## Key switches and keyboard case
+
+I used a set of Matias linear key-switches. I have previously found these keys-witches to work really well but they require a lot of force to depress, especially if you are typing a really complicated cord. To address this, I opened up the keys and cut the springs inside them to about 3/4th of their original length. This seemed to help a little.
+
+![Crayon box after the crayons are taken out](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/crayon_box_emptied.jpg)
+
+To put the key-switches on the crayon box, I used a scissors to punch a set of holes for the pegs in the top of the box - it was helpful to first draw a set of guides based on my key outlines. 
+
+![Template mounted on the Crayonboard](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/switch_location_template.jpg)
+
+Most of the switches rest on top of the plastic case, with only the contact pegs (small metal bits) pushed through to the other side of the plastic. However, I wanted the thumb keys lowered compared to the other keys. I drilled a set 5 of holes in the plastic just wide enough for the sliding bit of the key-switch to fit through - 4 of these holes were for the regular vowel keys and one was for the number key, just to the right of the E and U keys. Here is what the holes looked like before the switches were added:
+
+![crayon case with holes drilled for switches](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/holes_for_switches.jpg)
+
+And this is what it looked like after the switches were added (plus a paint job to make it look a little nicer):
+
+![Matias switches attached to the case](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/crayonboard_with_switches.jpg)
+
+On the other side, you can see that for most of the switches, just the metal leads poke through. This is just enough clearance to solder onto the wires/diodes.
+
+![Matias switches attached to the case, viewed from the underside](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/switches_attached.jpg)
 
 ## Keys and layout:
 
@@ -27,26 +49,6 @@ I know from experience that it is nearly impossible to cast a perfect fit for th
 Then I used a Dremel tool to shave off some of the material around the edges so I could just glue these key stems to the bottom of my custom-made keys. Here is a picture of the 3D-printed parts mounted on the Crayonboard:
 
 ![3D-printed parts mounted on the Crayonboard](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/ready_to_glue_keys.jpg)
-
-## Key switches and keyboard case
-
-I used a set of Matias linear key-switches. I have previously found these keys-witches to work really well but they require a lot of force to depress, especially if you are typing a really complicated cord. To address this, I opened up the keys and cut the springs inside them to about 3/4th of their original length. This seemed to help a little.
-
-To put the key-switches on the crayon box, I used a scissors to punch a set of holes for the pegs in the top of the box - it was helpful to first draw a set of guides based on my key outlines. 
-
-![3D-printed parts mounted on the Crayonboard](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/switch_location_template.jpg)
-
-Most of the switches rest on top of the plastic case, with only the contact pegs (small metal bits) pushed through to the other side of the plastic. However, I wanted the thumb keys lowered compared to the other keys. I drilled a set 5 of holes in the plastic just wide enough for the sliding bit of the key-switch to fit through - 4 of these holes were for the regular vowel keys and one was for the number key, just to the right of the E and U keys. Here is what the holes looked like before the switches were added:
-
-![crayon case with holes drilled for switches](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/holes_for_switches.jpg)
-
-And this is what it looked like after the switches were added (plus a paint job to make it look a little nicer):
-
-![Matias switches attached to the case](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/crayonboard_with_switches.jpg)
-
-On the other side, you can see that for most of the switches, just the metal leads poke through. This is just enough clearance to solder onto the wires/diodes.
-
-![Matias switches attached to the case, viewed from the underside](https://github.com/escaped-echidna/StenoFW/blob/master/crayonboard_pics/switches_attached.jpg)
 
 ## Wiring
 
@@ -77,16 +79,24 @@ Of course I didn’t use different colors of wires, nor did I solder the rows an
 I’m using the StenoFW software modified for Volksboard, and further modifying for my setup. Primarily I had to modify the .py file defining the physical layout. There are a couple different layouts already included when you download the software - Volksboard_2.py, Stenoboard.py etc. I created a new one and called it ‘Crayonboard.py.’ The main thing to change was the key matrix:
 
 `stenoKeys = [`
-  `['S1','T','P','H','Star1', '-F', '-P', '-L', '-T', '-D'],`
+ 
+ `['S1','T','P','H','Star1', '-F', '-P', '-L', '-T', '-D'],`
+
   `['S2','K','W','R','Star3', '-R', '-B', '-G', '-S', '-Z'],`
+
   `['None', 'None', 'None', 'A','O','E','U','Num1','None','None'],`
+
 `]`
 
 
 `qwertyMapping = [`
-    `['q','w','e','r','t', 'u', 'i', 'o', 'p', '['],`
+   
+ `['q','w','e','r','t', 'u', 'i', 'o', 'p', '['],`
+
     `['a','s','d','f','y','j', 'k', 'l', ';', '\''],`
+
     `[' ',' ',' ', 'c','v','n','m','1',' ',' '],`
+
 `]`
 
 But also I had to set the correct number for the LED pin
@@ -106,9 +116,13 @@ Make sure before running the Arduino IDE to change the line in ‘stenoFW.ino’
 For my setup I just wanted NKRO protocol only - no gemini or anything. So I just commented out all of the contents of the function labeled ‘void fn1(){}’ and the contents of the functions labeled ‘void fn2’ and ’void fn1fn2’. This keyboard doesn’t have function keys anyway. I set the keyboard as NKRO like this:  
 
 `// Protocol state`
+
 `#define GEMINI 0`
+
 `#define TXBOLT 1`
+
 `#define NKRO 2`
+
 `int protocol = NKRO;`
 
 
